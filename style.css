@@ -1,0 +1,73 @@
+/* General page style */
+body {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  margin: 0;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  max-width: 600px;
+  width: 90%;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Quote box */
+.quote-box {
+  background-color: #f7f7f7;
+  padding: 20px 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  min-height: 100px;
+  position: relative;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+/* Quote text */
+#quoteText {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #444;
+  margin: 0 0 10px 0;
+}
+
+/* Quote author */
+#quoteAuthor {
+  font-size: 1rem;
+  font-style: italic;
+  color: #666;
+  margin: 0;
+}
+
+/* Button style */
+#newQuoteBtn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+#newQuoteBtn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
